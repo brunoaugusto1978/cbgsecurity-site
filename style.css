@@ -199,3 +199,38 @@ h3 { font-size: 21px; }
   .contact-card img { width: 110px; }
   h1 { font-size: 42px; }
 }
+
+/* ThreatForge */
+.product-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(22,139,255,.06); }
+.product-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: center; }
+.product-video { margin: 0; min-width: 0; }
+.product-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #07111f; border: 1px solid rgba(22,139,255,.45); border-radius: 16px; }
+.product-video figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+.product-steps { list-style: none; counter-reset: passo; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.product-steps li { counter-increment: passo; border-top: 2px solid var(--blue); padding-top: 16px; }
+.product-steps strong { display: block; font-size: 20px; }
+.product-steps strong::before { content: counter(passo) ". "; color: var(--blue-2); }
+.product-steps span { display: block; color: var(--muted); margin-top: 6px; }
+.product-hero > h1, .product-hero > .hero-text { max-width: 860px; }
+.product-hero { position: relative; }
+.product-hero .product-video { margin-top: 44px; }
+.shot-row { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; align-items: center; padding: 36px 0; border-top: 1px solid var(--line); }
+.shot-row p { color: var(--muted); }
+.shot-row img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.table-wrap { overflow-x: auto; }
+.table-wrap table { width: 100%; border-collapse: collapse; }
+.table-wrap th, .table-wrap td { text-align: left; padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.table-wrap tbody th { font-weight: 500; }
+.table-wrap td { color: var(--muted); }
+.text-link, .card-link { color: var(--blue-2); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.card-link { display: inline-block; margin-top: 14px; font-weight: 700; }
+section[id] { scroll-margin-top: 76px; }
+
+@media (max-width: 980px) {
+  .product-grid, .shot-row { grid-template-columns: 1fr; gap: 28px; }
+  .product-steps { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .product-steps { grid-template-columns: 1fr; }
+  .table-wrap th, .table-wrap td { padding: 12px 8px; font-size: 15px; }
+}
