@@ -35,3 +35,17 @@ window.addEventListener('scroll', () => {
   if (!header) return
   header.style.boxShadow = window.scrollY > 10 ? '0 12px 40px rgba(0,0,0,.22)' : 'none'
 })
+
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  const label = button.textContent
+  button.setAttribute('aria-live', 'polite')
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(button.dataset.copy)
+      button.textContent = 'E-mail copiado'
+    } catch {
+      button.textContent = 'Selecione o e-mail acima'
+    }
+    setTimeout(() => { button.textContent = label }, 3000)
+  })
+})
