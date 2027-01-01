@@ -234,3 +234,6 @@ section[id] { scroll-margin-top: 76px; }
   .product-steps { grid-template-columns: 1fr; }
   .table-wrap th, .table-wrap td { padding: 12px 8px; font-size: 15px; }
 }
+.contact-card .contact-mail { color: var(--text); font-size: clamp(19px, 2.6vw, 26px); font-weight: 800; margin: 12px 0 0; overflow-wrap: anywhere; user-select: all; }
+.contact-card .contact-note { font-size: 14px; margin-bottom: 0; }
+button.btn { font: inherit; font-weight: 800; cursor: pointer; }
