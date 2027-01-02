@@ -53,6 +53,6 @@ www.cbgsecurity.com.br
 
 ## Perfis usados
 
-- LinkedIn pessoal: https://www.linkedin.com/in/bruno-augusto-lobo-soares/
+- LinkedIn pessoal: https://www.linkedin.com/in/brunolobo-cti/
 - LinkedIn CBG: https://www.linkedin.com/company/cbgsecurity/
 - GitHub: https://github.com/brunoaugusto1978
